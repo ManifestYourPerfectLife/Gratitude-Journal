@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mtpl-journal-v13';
+const CACHE_NAME = 'mtpl-journal-v14';
  
 self.addEventListener('install', function(event) {
   self.skipWaiting();
